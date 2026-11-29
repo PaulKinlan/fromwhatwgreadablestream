@@ -1,10 +1,19 @@
 {
   "name": "fromwhatwgreadablestream",
   "version": "1.0.3",
-  "description": "Creates a node readable stream from a WhatWGStream",
+  "description": "Creates a Node.js Readable stream from a WHATWG ReadableStream",
   "main": "lib/index.js",
+  "files": [
+    "lib/",
+    "LICENCE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
-    "test": "node test/index.js"
+    "check": "node --check lib/index.js && node --check test/index.js",
+    "test": "node --test test/index.js"
   },
   "keywords": [
     "streams",
